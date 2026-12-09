@@ -1,20 +1,20 @@
 {
-  "name": "modelcontextprotocol",
-  "package": "modelcontextprotocol",
-  "version": "1.0.0",
-  "title": "مكتبة modelcontextprotocol — مكتبة modelcontextprotocol للغة APL للغة APL",
-  "description": "مكتبة modelcontextprotocol للغة APL. كلمات عربية للغة APL تلف حزمة modelcontextprotocol.",
-  "entry": "modelcontextprotocol_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "modelcontextprotocol"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "modelcontextprotocol"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-modelcontextprotocol"
+ "name": "modelcontextprotocol",
+ "package": "modelcontextprotocol",
+ "version": "1.0.0",
+ "title": "مكتبة modelcontextprotocol للغة APL",
+ "description": "مكتبة modelcontextprotocol للغة APL. كلمات عربية للغة APL تلف حزمة modelcontextprotocol.",
+ "entry": "modelcontextprotocol_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "modelcontextprotocol"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "modelcontextprotocol"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-modelcontextprotocol"
 }
