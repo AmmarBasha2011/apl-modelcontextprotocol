@@ -3,7 +3,7 @@
  "package": "modelcontextprotocol",
  "version": "1.0.0",
  "title": "مكتبة modelcontextprotocol للغة APL",
- "description": "مكتبة modelcontextprotocol للغة APL. كلمات عربية للغة APL تلف حزمة modelcontextprotocol.",
+ "description": "توليد مشاريع بروتوكول MCP بأسماء عربية: الهياكل الجاهزة وتتبّع الأحداث.",
  "entry": "modelcontextprotocol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
